@@ -1,2 +1,1 @@
-# Research-Assinment-1
-Foundations of Data Analytics and Data Science
+The assignment is covering the fundamentaltechniques for transforming raw data into actionable insights while focusing on data collection,cleaning and visualization.
